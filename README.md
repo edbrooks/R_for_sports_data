@@ -61,7 +61,7 @@ Enjoy the process and try to get involved in the wider R community (e.g., #rstat
 
 🔗 &nbsp; *[https://github.com/SteveLane/superNetballR](https://github.com/SteveLane/superNetballR/)* 
 
-**Tennis Data**
+**Tennis Elo Prediction Data**
 
 🔗 &nbsp; *[https://github.com/skoval/deuce](https://github.com/skoval/deuce)*
 
