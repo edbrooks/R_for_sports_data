@@ -65,9 +65,7 @@ Enjoy the process and try to get involved in the wider R community (e.g., #rstat
 
 🔗 &nbsp; *[https://github.com/skoval/deuce](https://github.com/skoval/deuce)*
 
-**WTA Tennis Rankings, Results, and Stats**
 
-🔗 &nbsp; *[https://github.com/JeffSackmann/tennis_wta](https://github.com/JeffSackmann/tennis_wta)*
 
 <br />
 
