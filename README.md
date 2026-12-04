@@ -17,10 +17,6 @@ Enjoy the process and try to get involved in the wider R community (e.g., #rstat
 
 🔗 &nbsp; *[https://github.com/jimmyday12/fitzRoy](https://github.com/jimmyday12/fitzRoy)*
 
-**ATP, WTA, Challenger, and ITF Tennis Results and Stats**
-
-🔗 &nbsp; *[https://livetennisapi.com/data/academic](https://livetennisapi.com/data/academic)*
-
 **Baseball Data**
 
 🔗 &nbsp; *[https://github.com/BillPetti/baseballr](https://github.com/BillPetti/baseballr)* 
@@ -64,6 +60,10 @@ Enjoy the process and try to get involved in the wider R community (e.g., #rstat
 **Tennis Elo Prediction Data**
 
 🔗 &nbsp; *[https://github.com/skoval/deuce](https://github.com/skoval/deuce)*
+
+**Tennis (ATP, WTA, Challenger, and ITF) Match Data**
+
+🔗 &nbsp; *[https://livetennisapi.com/data/academic](https://livetennisapi.com/data/academic)*
 
 
 
