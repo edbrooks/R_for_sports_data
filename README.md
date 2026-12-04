@@ -17,9 +17,9 @@ Enjoy the process and try to get involved in the wider R community (e.g., #rstat
 
 🔗 &nbsp; *[https://github.com/jimmyday12/fitzRoy](https://github.com/jimmyday12/fitzRoy)*
 
-**ATP Tennis Rankings, Results, and Stats**
+**ATP, WTA, Challenger, and ITF Tennis Results and Stats**
 
-🔗 &nbsp; *[https://github.com/JeffSackmann/tennis_atp](https://github.com/JeffSackmann/tennis_atp)*
+🔗 &nbsp; *(https://livetennisapi.com/data/academichttps://livetennisapi.com/data/academichttps://livetennisapi.com/data/academic)*
 
 **Baseball Data**
 
