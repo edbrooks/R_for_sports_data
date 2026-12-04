@@ -69,59 +69,6 @@ Enjoy the process and try to get involved in the wider R community (e.g., #rstat
 
 <br />
 
-## Twitter accounts to follow <img src="https://img.icons8.com/fluent/48/000000/twitter.png"/>
-A few quick points:
-1. This is not an exhaustive list, just some accounts that come to mind; 
-2. They are in absolutely no particular order;
-3. Many of these people could easily fit in multiple categories
-
-**R & Sport**
-
-[@dataandme](https://twitter.com/dataandme)
-[@StatsbyLopez](https://twitter.com/StatsbyLopez)
-[@MeghanMHall](https://twitter.com/MeghanMHall)
-[@alicesweeting](https://twitter.com/alicesweeting)
-[@mitch_mooney](https://twitter.com/mitch_mooney)
-[@heidithornton09](https://twitter.com/heidithornton09)
-[@alittlefitness](https://twitter.com/alittlefitness)
-[@benbbaldwin](https://twitter.com/benbbaldwin)
-[@jacquietran](https://twitter.com/jacquietran)
-[@mitchhendo](https://twitter.com/mitchhendo)
-[@nnstats](https://twitter.com/nnstats)
-[@StatsOnTheT](https://twitter.com/StatsOnTheT)
-
-**Data Viz in R**
-
-[@thomas_mock](https://twitter.com/thomas_mock)
-[@CedScherer](https://twitter.com/CedScherer)
-[@thomasp85](https://twitter.com/thomasp85)
-[@ClausWilke](https://twitter.com/@ClausWilke)
-[@drob](https://twitter.com/drob)
-[@OSPpatrick](https://twitter.com/OSPpatrick)
-[@ellis_hughes](https://twitter.com/ellis_hughes)
-[@R4DScommunity](https://twitter.com/R4DScommunity)
-
-
-**Everything R**
-
-[@hadleywickham](https://twitter.com/hadleywickham)
-[@apreshill](https://twitter.com/apreshill)
-[@JennyBryan](https://twitter.com/JennyBryan)
-[@robinson_es](https://twitter.com/robinson_es)
-[@nj_tierney](https://twitter.com/nj_tierney)
-[@mdneuzerling](https://twitter.com/mdneuzerling)
-
-
-**Statistics**
-
-[@dsquintana](https://twitter.com/dsquintana)
-[@lakens](https://twitter.com/lakens)
-[@ChelseaParlett](https://twitter.com/ChelseaParlett)
-[@MT_statistics](https://twitter.com/MT_statistics)
-[@MatterOfStats](https://twitter.com/MatterOfStats)
-
-<br />
-
 ## Extra Resources 📚
 
 📑 &nbsp; [RStudio Education](https://education.rstudio.com/) by [@RStudioEDU](https://twitter.com/RStudioEDU)
