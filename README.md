@@ -19,7 +19,7 @@ Enjoy the process and try to get involved in the wider R community (e.g., #rstat
 
 **ATP, WTA, Challenger, and ITF Tennis Results and Stats**
 
-🔗 &nbsp; *[https://livetennisapi.com/data/academichttps://livetennisapi.com/data/academichttps://livetennisapi.com/data/academic](https://livetennisapi.com/data/academic)*
+🔗 &nbsp; *[https://livetennisapi.com/data/academic](https://livetennisapi.com/data/academic)*
 
 **Baseball Data**
 
